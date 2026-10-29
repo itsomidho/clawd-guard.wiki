@@ -1,0 +1,5 @@
+- **"Ask" goes to whoever approves in your permission mode.** That's the dialog in default mode. In auto mode it's the classifier, so set a rule to `deny` if it must never run unattended.
+- **clawd-guard only tightens.** It never allows a call that your settings or permission rules refuse.
+- **It reads commands, it doesn't run a shell.** It splits the line at `;`, `&&`, `||` and `|`, and looks through `sudo` and `env`. A command hidden behind `eval`, a script file or an alias goes past it. Treat it as a seatbelt, not a sandbox.
+- **If the guard itself fails,** the call is refused with a message saying so, and `/guard off` gets you going again.
+- **Other plugins can read its counters:** clawd-statusbar or any other plugin can read `clawd-guard.denied`, `clawd-guard.asked` and `clawd-guard.last` from `$.state`.
