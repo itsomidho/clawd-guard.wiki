@@ -1,4 +1,4 @@
-**[clawd-guard](https://github.com/itsomidho/clawd-guard/wiki/)** 0.2.6
+**[clawd-guard](https://github.com/itsomidho/clawd-guard/wiki/)** 0.2.7
 
 - [Installation](https://github.com/itsomidho/clawd-guard/wiki/Installation)
 - [Usage](https://github.com/itsomidho/clawd-guard/wiki/Usage)

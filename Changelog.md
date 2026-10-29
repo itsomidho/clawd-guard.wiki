@@ -1,5 +1,11 @@
 Every release of clawd-guard, newest first, as published on [GitHub](https://github.com/itsomidho/clawd-guard/releases).
 
+## v0.2.7 · 2026-10-29
+
+- Shell writes to protected files are judged as Claude's Write tool is: redirections (> .env, >>, 2>, &>, with or without a space) and commands that write files (tee, cp, mv, install, ln, touch, truncate, dd of=, sed -i, perl -i). Reading a protected file, /dev/null, and > inside quoted text still pass.
+- The toast says BLOCKED or ASKED YOU, as the band does, without the shield emoji; /guard's messages drop it too.
+- plugin.json names the homepage, repository and keywords.
+
 ## v0.2.6 · 2026-10-28
 
 - The band shows the verdict as a chip in place of the shield emoji, in the family frame.
