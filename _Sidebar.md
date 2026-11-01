@@ -16,3 +16,4 @@
 - [clawd-git](https://github.com/itsomidho/clawd-git/wiki/)
 - [clawd-logs](https://github.com/itsomidho/clawd-logs/wiki/)
 - [clawd-debug](https://github.com/itsomidho/clawd-debug/wiki/)
+- [clawd-rtl](https://github.com/itsomidho/clawd-rtl/wiki/)
